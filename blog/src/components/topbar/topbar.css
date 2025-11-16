@@ -1,0 +1,60 @@
+.topbar{
+    width:100%;
+    height:50px;
+    background-color:rgb(255, 255, 255);
+
+    position: sticky;
+    top:0;
+    display: flex;
+    align-items: center;
+    font-family: "Josefin Sans", sans-serif;
+    z-index:999;
+
+}
+.topRight, .topLeft{
+    flex:3;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.topCenter{
+    flex:6;
+}
+
+
+.topImage{
+    width:40px;
+    height:40px;
+    border-radius:50px;
+    object-fit: cover;
+    cursor:pointer;
+}
+
+.topIcon{
+    font-size:20px;
+    margin-right:10px;
+    color:#444;
+    cursor:pointer;
+}
+
+.topList{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+.topListIcon{
+    margin-right:20px;
+    font-weight:300;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.topSearch{
+    font-size:20px;
+    color:#666;
+    cursor:pointer;
+    margin-left:10px;
+}
+

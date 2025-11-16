@@ -1,0 +1,65 @@
+.write{
+    padding-top:50px;
+}
+
+
+.writeImg{
+    margin-left:150px;
+    width:70vw;
+    height:250px;
+    border-radius:10px;
+    object-fit:cover;
+}
+.writeFormGroup{
+    margin-left:150px;
+    display:flex;
+    align-items:center; 
+}
+
+.writeIconAdd{
+    width:25px;
+    height:25px;
+    font-size:20px;
+    border-radius:50%;
+    border:1px solid;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+
+}
+
+.writeInput{
+    font-size:30px;
+    border:none;
+    padding:20px;
+    width:70vw;
+}
+.writeInput:focus{
+    outline: none;
+}
+
+.writeText{
+    font-size:20px;
+    height:100vh;  
+
+}
+
+.writeForm{
+    position:relative;
+}
+
+.writeSubmit{
+    position:absolute;
+    top:20px;
+    right:50px;
+    border:none;
+    background-color:teal;
+    color:white;
+    padding:10px;
+    cursor:pointer;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    font-size:16px;
+}
